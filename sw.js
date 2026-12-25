@@ -2,7 +2,7 @@
 'use strict';
 const ROOT = new URL('./', self.location.href);
 const PREFIX = 'obanimi-kitchen-pwa:' + ROOT.pathname + ':';
-const CACHE = PREFIX + '2.1.1-pwa-beta1';
+const CACHE = PREFIX + '2.1.2-pwa-beta2';
 const INDEX = new URL('index.html', ROOT).href;
 const ASSETS = ['index.html','manifest.webmanifest','icons/kitchen-192.png','icons/kitchen-512.png'].map(p => new URL(p, ROOT).href);
 self.addEventListener('install', e => {
