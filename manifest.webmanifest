@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Obanimi Kitchen",
+  "short_name": "Obanimi Kitchen",
+  "description": "Guided cooking, recipes, meal planning and shopping lists.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#193e33",
+  "background_color": "#faf7ef",
+  "icons": [
+    {
+      "src": "icons/kitchen-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/kitchen-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
